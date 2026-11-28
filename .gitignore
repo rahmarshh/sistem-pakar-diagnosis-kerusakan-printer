@@ -1,0 +1,19 @@
+# Lingkungan virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit (rahasia lokal, bukan tema)
+.streamlit/secrets.toml
