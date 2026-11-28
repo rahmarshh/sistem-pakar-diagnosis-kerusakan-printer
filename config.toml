@@ -1,0 +1,7 @@
+# Tema opsional agar warna widget (centang, radio, tombol) serasi dengan desain aplikasi.
+[theme]
+base = "light"
+primaryColor = "#0e9aa7"
+backgroundColor = "#f4f7fb"
+secondaryBackgroundColor = "#e9f0f7"
+textColor = "#172433"
